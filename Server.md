@@ -1,3 +1,25 @@
+# About
+
+Makes your webserver work
+
+Example webserver:
+
+```lua
+local mchttpserver = require("mchttp-server")
+
+local app = mchttpserver.new(80)
+
+app:listen("/echo","GET",function(pack)
+    return {body=pack.body,contentType="text/plain"}
+end)
+
+app:listen("/post","POST",function(pack)
+    print("MSG:",pack.body)
+end)
+
+app:run()
+```
+
 # Contents
 
 ## `api.new(port)`
@@ -11,7 +33,7 @@ You use this to listen to a route and if its a specified method and if you reque
 
 Example of method get:
 ```lua
-local api = require("MCHTTP-server")
+local api = require("mchttp-server")
 local server = api.new(80)
 
 server:listen("/echo","GET",function(packet)
@@ -22,7 +44,7 @@ server:run()
 ```
 Example of method POST:
 ```lua
-local api = require("MCHTTP-server")
+local api = require("mchttp-server")
 local server = api.new(80)
 
 app:listen("/post","POST",function(pack)
