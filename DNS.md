@@ -1,10 +1,10 @@
-### About
+# About
 
 DNS is the core of website stuff
 
-### Lookup File
+# Lookup File
 
-## Structure:
+### Structure:
 
 ```lua
 {
