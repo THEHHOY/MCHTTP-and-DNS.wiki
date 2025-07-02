@@ -1,5 +1,3 @@
-# Installation
-
 ## Client
 
 Put the libraries in any folder you want and if you have multiple modems you may edit the apis and change `api.MODEM` to `peripheral.wrap("Your Modem")`
